@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_yellow">#FFD400</color>
+    <color name="yellow_pressed">#E6BF00</color>
+    <color name="background_gray">#F7F7F7</color>
+    <color name="text_black">#111111</color>
+    <color name="text_secondary">#666666</color>
+    <color name="border_gray">#E5E5E5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="icon_green">#1DB954</color>
+    <color name="icon_red">#FF4D4F</color>
+    <color name="cancel_bg">#FFECEC</color>
+    <color name="cancel_red">#D93025</color>
+    <color name="info_bg">#F2EEFF</color>
+    <color name="green_pickup">#1DB954</color>
+    <color name="red_drop">#FF4D4F</color>
+    <color name="border_color">#E5E5E5</color>
+</resources>

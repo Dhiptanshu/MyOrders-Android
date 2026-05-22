@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyOrdersApp</string>
+    <string name="my_orders">My Orders</string>
+    <string name="orders_subtitle">View your completed trips here. You can download invoices or quickly book the same order again.</string>
+    <string name="search_hint">Search by Order ID / Location</string>
+    <string name="filter">Filter</string>
+    <string name="sort">Sort</string>
+    <string name="tab_all_orders">All Orders</string>
+    <string name="tab_completed">Completed</string>
+    <string name="tab_cancelled">Cancelled</string>
+    <string name="tab_booked_again">Booked Again</string>
+    <string name="info_text_hindi">यहाँ आपके सभी पिछले ऑर्डर दिखाए गए हैं।
+आप इनवॉइस डाउनलोड कर सकते हैं या उसी पते पर दोबारा ऑर्डर कर सकते हैं।</string>
+    <string name="invoice">Invoice</string>
+    <string name="book_again">Book Again</string>
+    <string name="help">Help</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_payments">Payments</string>
+    <string name="nav_account">Account</string>
+</resources>
